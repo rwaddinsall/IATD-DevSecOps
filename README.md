@@ -4,6 +4,7 @@
 ## Overview
 
 DevSecOps pipeline implementation built on VAmPI (Vulnerable API). Demonstrates automated security testing, container signing, and cloud deployment. Part of IAT NSW DevSecOps course.
+Original repo https://github.com/erev0s/VAmPI
 
 ## Technical Stack
 
